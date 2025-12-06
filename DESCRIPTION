@@ -1,0 +1,153 @@
+Copier 🗂️
+A sleek, lightweight macOS menu bar application for effortlessly copying multiple files to any destination folder with a single click.
+This is a part of a suite im working on to make working easier and better for people i already did : 
+NoteMe
+Copier
+(btw it prounounces ko-pi-yer) not (ko-pye)!
+
+✨ Features
+🌙 Menu Bar Integration: Quietly sits in your menu bar, accessible anytime
+
+📁 Multi-File Selection: Select multiple files at once for batch copying
+
+🎯 Smart Destination Picker: Choose any folder as your destination
+
+🔄 Progress Tracking: Visual progress bar shows copy status in real-time
+
+🛡️ No Overwrites: Automatically renames duplicates (e.g., file (1).pdf)
+
+📊 File Preview: See file names and sizes before copying
+
+🚫 Error Handling: Clear error messages for permission issues or failures
+
+🎨 Clean UI: Modern SwiftUI interface with macOS-native design
+
+🚀 Installation
+Go to the code tab the search Releases then download the most recent file then you are done!
+
+🛠️ Requirements
+macOS: 14.0 or later (because of onChange htat was deprecated for version older than 14.0, i am working for a version that works for older versions of macOS)
+
+📖 Usage
+Launch Copier from Applications
+
+Click the folder icon in your menu bar (top-right)
+
+Add Files → Click "Add Files" button or use drag & drop
+
+Choose Destination → Select where to copy the files
+
+Copy → Click "Copy Files" and watch the progress
+
+Pro Tips:
+Use Shift+Click or Cmd+Click to select multiple files
+
+Files are automatically renamed if duplicates exist in destination
+
+The app clears your selection after successful copy (optional)
+
+🏗️ Project Structure
+text
+Copier/
+├── CopierApp.swift         
+├── ContentView.swift        
+├── FileCopyViewModel.swift  
+└── Info.plist              
+🔧 Technical Details
+Architecture: MVVM (Model-View-ViewModel)
+
+UI Framework: SwiftUI with AppKit integration
+
+File Operations: Foundation's FileManager
+
+Menu Bar: NSStatusItem with NSPopover
+
+Concurrency: Grand Central Dispatch (GCD) for background operations
+
+Key Components:
+AppDelegate: Manages menu bar lifecycle
+
+ContentView: SwiftUI view with file listing and controls
+
+FileCopyViewModel: Handles file selection, validation, and copying
+
+URL extension: File size formatting utilities
+
+🤝 Contributing
+Contributions are welcome! Here's how:
+
+Fork the repository
+
+Create a feature branch (git checkout -b feature/AmazingFeature)
+
+Commit changes (git commit -m 'Add AmazingFeature')
+
+Push to branch (git push origin feature/AmazingFeature)
+
+Open a Pull Request
+
+📋 To-Do / Roadmap
+Keyboard shortcuts (Cmd+S for files, Cmd+D for destination)
+
+Recent folders history
+
+Drag & drop support
+
+File filtering by type
+
+Notifications when copy completes
+
+Settings panel for preferences
+
+Dark mode optimizations
+
+App Store distribution
+
+🐛 Known Issues
+Sandbox permissions may require manual approval in System Settings
+
+Very large files (>1GB) may take time with progress updates
+
+Special characters in file names may cause issues (working on fix)
+
+🔒 Permissions
+Copier needs access to:
+
+Desktop folder (to copy files to Desktop)
+
+Documents folder (to access files from Documents)
+
+Downloads folder (optional, for flexibility)
+
+These permissions are requested when first accessing protected folders.
+
+❓ FAQ
+Q: Why doesn't Copier appear in my menu bar?
+A: Check if it's running in the Dock. If not, launch from Applications. You may need to allow it in Security & Privacy settings.
+
+Q: Can I copy files to external drives?
+A: Yes! Just select the external drive as your destination folder.
+
+Q: Does it overwrite existing files?
+A: No, it automatically renames duplicates (adds numbers).
+
+Q: How do I quit the app?
+A: Right-click the menu bar icon and select "Quit", or use Cmd+Q when the popover is open.
+
+Q: Can I suggest a feature?
+A: Absolutely! Open an issue on GitHub with your suggestion.
+
+📄 License
+Distributed under the MIT License. See LICENSE for more information.
+
+🙏 Acknowledgments
+Built with SwiftUI and AppKit
+
+Icons made by me in Photopea.
+
+Inspired by the need for a simple, menu-bar file utility
+
+Thanks to all contributors and testers
+
+📬 Contact
+Ryad - @r.y.a.d - ryad.benz12@gmail.com
